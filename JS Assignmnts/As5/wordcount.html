@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Word Counter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <form>
+        <h1>Word Counter</h1>
+        <p>
+            <textarea id="text" rows="10" cols="60"
+                placeholder="Enter text here"></textarea>
+        </p>
+        <p>
+            Search Word:
+            <input type="text" id="word">
+        </p>
+        <p>
+            <input type="button" value="Calculate" onclick="countWord()">
+        </p>
+        <p>
+            Count: <span id="result">0</span>
+        </p>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+<form id="studentForm" onsubmit="return validateForm()">
+    <h1>Registration Form</h1>
+    <p>
+        First Name:
+        <input type="text" id="fname" maxlength="50">
+    </p>
+    <p>
+        Last Name:
+        <input type="text" id="lname" maxlength="50">
+    </p>
+    <p>
+        Date of Birth:
+        <select id="day">
+            <option value="">Day</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+            <option value="13">13</option>
+            <option value="14">14</option>
+            <option value="15">15</option>
+            <option value="16">16</option>
+            <option value="17">17</option>
+            <option value="18">18</option>
+            <option value="19">19</option>
+            <option value="20">20</option>
+            <option value="21">21</option>
+            <option value="22">22</option>
+            <option value="23">23</option>
+            <option value="24">24</option>
+            <option value="25">25</option>
+            <option value="26">26</option>
+            <option value="27">27</option>
+            <option value="28">28</option>
+            <option value="29">29</option>
+            <option value="30">30</option>
+            <option value="31">31</option>
+        </select>
+        <select id="month">
+    <option value="">Month</option>
+    <option value="January">January</option>
+    <option value="February">February</option>
+    <option value="March">March</option>
+    <option value="April">April</option>
+    <option value="May">May</option>
+    <option value="June">June</option>
+    <option value="July">July</option>
+    <option value="August">August</option>
+    <option value="September">September</option>
+    <option value="October">October</option>
+    <option value="November">November</option>
+    <option value="December">December</option>
+</select>
+        <select id="year">
+    <option value="">Year</option>
+    <option value="2000">2000</option>
+    <option value="2001">2001</option>
+    <option value="2002">2002</option>
+    <option value="2003">2003</option>
+    <option value="2004">2004</option>
+    <option value="2005">2005</option>
+    <option value="2006">2006</option>
+    <option value="2007">2007</option>
+</select>
+    </p>
+    <p>
+        Father's Name:
+        <input type="text" id="father" maxlength="50">
+    </p>
+    <p>
+        Mother's Name:
+        <input type="text" id="mother" maxlength="50">
+    </p>
+    <p>
+        Gender:
+        <input type="radio" name="gender" value="Male" > Male
+        <input type="radio" name="gender" value="Female" > Female
+        <input type="radio" name="gender" value="Other" > Other
+    </p>
+    <p>
+        Nationality:
+        <select id="nationality">
+    <option value="">Select Nationality</option>
+    <option value="USA">USA</option>
+    <option value="UK">UK</option>
+    <option value="Australia">Australia</option>
+    <option value="China">China</option>
+    <option value="India">India</option>
+    <option value="Japan">Japan</option>
+    <option value="France">France</option>
+    <option value="Germany">Germany</option>
+    <option value="Brazil">Brazil</option>
+</select>
+    </p>
+    <p>
+        Course:
+        <select id="course">
+    <option value="">Select Course</option>
+    <option value="B.Tech">B.Tech</option>
+    <option value="M.Tech">M.Tech</option>
+    <option value="MCA">MCA</option>
+    <option value="M.Phil">M.Phil</option>
+    <option value="Ph.D">Ph.D</option>
+</select>
+    </p>
+    <p>
+        Specialization:
+       <select id="specialization">
+    <option value="">Select Specialization</option>
+    <option value="ECE">ECE</option>
+    <option value="CSE">CSE</option>
+    <option value="ME">ME</option>
+    <option value="PE">PE</option>
+    <option value="CE">CE</option>
+    <option value="AE">AE</option>
+    <option value="CHE">CHE</option>
+</select>
+    </p>
+    <p>
+        Notes:
+    </p><p>
+        <textarea id="notes" cols="50" rows="5"></textarea>
+    </p>
+    <p>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </p>
+</form>
+</body>
+</html>
